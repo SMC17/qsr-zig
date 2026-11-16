@@ -36,3 +36,7 @@ No performance claim is made. There is no benchmark yet.
 | `src/elimination.zig` | elimination with 8-lane `@Vector(8, u64)` row swap and XOR |
 | `src/prefetch.zig` | prefetch, then the same elimination |
 | `src/diff_test.zig` | differential tests against a naive reference |
+
+## Unified C ABI, Python Wheel & WASM
+
+Core primitives from this repository are also cross-pollinated into **[SMC17/zinging (`zig-substrate`)](https://github.com/SMC17/zinging)** with C11 ABI bindings (`199` symbols), standalone Python wheels, JSON-RPC daemon (`substrate serve`), and `wasm32` builds.
